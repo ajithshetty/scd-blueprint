@@ -303,7 +303,7 @@ export default function SCDBlueprint() {
   return (
     <div className="scd-grid-bg min-h-screen w-full flex justify-center py-8 px-4">
       <style>{FONT_STYLE}</style>
-      <div className="w-full max-w-3xl">
+      <div className="w-full max-w-6xl">
         {/* corner registration marks */}
         <div className="relative border border-cyan-400/25 rounded-sm overflow-hidden">
           <div className="absolute top-0 left-0 w-3 h-3 border-t-2 border-l-2 border-amber-400/70 z-10" />
