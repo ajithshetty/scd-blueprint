@@ -6,5 +6,5 @@ import react from "@vitejs/plugin-react";
 // If you're deploying to a USER/ORG page (username.github.io), set base to "/"
 export default defineConfig({
   plugins: [react()],
-  base: "/",
+  base: "/scd-blueprint/",
 });
